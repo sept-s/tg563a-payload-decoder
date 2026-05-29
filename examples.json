@@ -157,55 +157,55 @@
         "description": "an example of an invalid downlink command" ,
         "input": {
             "data": [
-                { 
-                    "command": "GET_RX_RSSI", 
-                    "parameter": 5 
+                {
+                    "command": "GET_RX_RSSI",
+                    "parameter": 5
                 }
             ]
         },
-        "output": { 
+        "output": {
             "errors": ["Invalid command"]
         }
     },
     {
         "type": "downlink-encode",
-        "description": "an example of a downlink with an invalid parameter" ,
+        "description": "an example of a downlink with an invalid parameter",
         "input": {
             "data": [
-                { 
-                    "command": "SET_TX_PERIOD", 
-                    "parameter": 9 
+                {
+                    "command": "SET_TX_PERIOD",
+                    "parameter": 9
                 }
             ]
         },
-        "output": { 
+        "output": {
             "errors": ["Invalid parameter: the value shall be in [0,1,2,3,4,5,6,7]"]
         }
     },
     {
         "type": "downlink-encode",
-        "description": "an example of a downlink encoded with an invalid data format" ,
+        "description": "an example of a downlink encoded with an invalid data format",
         "input": {
-            "data": "command=1" 
+            "data": "command=1"
         },
-        "output": { 
+        "output": {
             "errors": ["The data shall be an array"]
         }
     },
     {
         "type": "downlink-encode",
-        "description": "an example of a downlink encoded with an invalid data format" ,
+        "description": "an example of a downlink encoded with an invalid data format",
         "input": {
             "data": [
-                { 
-                    "command": "SET_CONFIG_MSB", 
-                    "parameter": 14 }, 
-                { 
-                    "parameter": 6 
+                {
+                    "command": "SET_CONFIG_MSB",
+                    "parameter": 14 },
+                {
+                    "parameter": 6
                 }
-            ] 
+            ]
         },
-        "output": { 
+        "output": {
             "errors": ["Invalid data at position 1: the data shall be an array of object command"]
         }
     },
@@ -243,8 +243,8 @@
         },
         "output": {
             "data": [
-                { 
-                    "command": "SET_TX_PERIOD", 
+                {
+                    "command": "SET_TX_PERIOD",
                     "parameter": 5
                 }
             ]
@@ -262,5 +262,4 @@
             "errors": ["Invalid fPort"]
         }
     }
-
 ]
