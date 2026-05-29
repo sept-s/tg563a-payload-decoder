@@ -42,7 +42,7 @@ function timeCounterToSeconds(byteArray) {
 }
 
 function decodeTemperature(value) {
-    if (value > 128)
+    if (value > 127)
         return value - 256;
     return value;
 }
@@ -209,10 +209,8 @@ function decodeDownlink(input) {
             if (command == null) // command not found
             {
                 errors.push("Invalid command");
-
             }
         }
-
     }
     else {
         errors.push("Invalid fPort");
