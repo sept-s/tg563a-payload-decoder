@@ -1,6 +1,6 @@
 {
   "name": "tg563a-payload-decoder",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "LoRaWAN Payload Codec for Smoke Detector TG563A",
   "main": "index.js",
   "scripts": {
