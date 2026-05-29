@@ -2,7 +2,7 @@
   "codecId": "563a",
   "sourceUrl": "https://github.com/sept-s/tg563a-payload-decoder",
   "vendorId": "1115",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "main": "index.js",
   "specVersion": "1.0.0",
   "name": "tg563a-payload-decoder",
